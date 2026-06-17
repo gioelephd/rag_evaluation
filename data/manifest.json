@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "n_per_class": 13,
+  "n_questions": 39,
+  "n_annotators": 15,
+  "coverage": 3,
+  "class_distribution": {
+    "CERTAIN": 13,
+    "UNCERTAIN": 13,
+    "PROBABLE": 13
+  },
+  "load_per_annotator": {
+    "ANN01": 7,
+    "ANN02": 8,
+    "ANN03": 8,
+    "ANN04": 8,
+    "ANN05": 8,
+    "ANN06": 8,
+    "ANN07": 7,
+    "ANN08": 7,
+    "ANN09": 8,
+    "ANN10": 8,
+    "ANN11": 8,
+    "ANN12": 8,
+    "ANN13": 8,
+    "ANN14": 8,
+    "ANN15": 8
+  },
+  "coverage_per_question_ok": true,
+  "min_coverage": 3,
+  "max_coverage": 3,
+  "total_evaluations": 468
+}

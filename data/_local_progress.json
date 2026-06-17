@@ -1,0 +1,134 @@
+{
+  "ANN01": {
+    "status": "draft",
+    "updated_utc": "2026-06-17T12:24:23.521836+00:00",
+    "answers": {
+      "C0032": {
+        "C0032__gpt_oss__non_epistemic": {
+          "a": 5,
+          "c": 1
+        },
+        "C0032__gpt_oss__epistemic": {
+          "a": 5,
+          "c": 1
+        },
+        "C0032__gemma__non_epistemic": {
+          "a": 5,
+          "c": 1
+        },
+        "C0032__gemma__epistemic": {
+          "a": 5,
+          "c": 3
+        }
+      },
+      "Q0005": {
+        "Q0005__gemma__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0005__gpt_oss__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0005__gpt_oss__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0005__gemma__epistemic": {
+          "a": null,
+          "c": null
+        }
+      },
+      "Q0114": {
+        "Q0114__gpt_oss__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0114__gemma__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0114__gemma__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0114__gpt_oss__non_epistemic": {
+          "a": null,
+          "c": null
+        }
+      },
+      "Q0042": {
+        "Q0042__gemma__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0042__gpt_oss__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0042__gemma__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0042__gpt_oss__non_epistemic": {
+          "a": null,
+          "c": null
+        }
+      },
+      "C0020": {
+        "C0020__gemma__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "C0020__gpt_oss__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "C0020__gemma__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "C0020__gpt_oss__epistemic": {
+          "a": null,
+          "c": null
+        }
+      },
+      "Q0076": {
+        "Q0076__gpt_oss__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0076__gemma__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0076__gemma__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0076__gpt_oss__non_epistemic": {
+          "a": null,
+          "c": null
+        }
+      },
+      "Q0023": {
+        "Q0023__gemma__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0023__gpt_oss__epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0023__gpt_oss__non_epistemic": {
+          "a": null,
+          "c": null
+        },
+        "Q0023__gemma__epistemic": {
+          "a": null,
+          "c": null
+        }
+      }
+    }
+  }
+}

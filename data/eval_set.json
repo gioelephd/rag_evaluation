@@ -1,0 +1,1447 @@
+{
+  "items": [
+    {
+      "id": "C0022",
+      "object_no": 90,
+      "object_name": "terracotta figurata",
+      "inventory": "05/167",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 90 (terracotta figurata, inv. 05/167) del catalogo?",
+      "gold_answer": "Proviene da Paternò.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "90 TERRACOTTA FIGURATA: TESTA FEMMINILE MODIATA (05/167), (ﬁg. 19). Provenienza: Paternò.",
+      "answers": [
+        {
+          "answer_uid": "C0022__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto n. 90 è Paternò.\n\nSi tratta di una testa femminile in terracotta figurata, realizzata in argilla rossa, grigia alla frattura e bruna in superficie, con dimensioni di 15,4 cm di altezza e 9,5 cm di larghezza. L'opera, databile alla seconda metà del IV secolo a.C., è caratterizzata da una tecnica di esecuzione a matrice doppia e presenta elementi che l'inquadrano nel contesto del revival dello stile classico tipico dell'età timoleontea."
+        },
+        {
+          "answer_uid": "C0022__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 90 è Paternò.\n\nSi tratta di una testa femminile in terracotta figurata, realizzata in argilla rossa con grigia alla frattura e bruna in superficie. L'opera, databile alla seconda metà del IV secolo a.C., presenta una tecnica esecutiva a matrice doppia. Dal punto di vista contestuale, il pezzo si inserisce nell'ambito del revival dello stile classico riscontrabile nell'età timoleontea."
+        },
+        {
+          "answer_uid": "C0022__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza dell’oggetto n. 90 (terracotta figurata, inv. 05/167) è Paternò."
+        },
+        {
+          "answer_uid": "C0022__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza: Paternò.  \n(Rizza 1957, pp. 202‑203, fig. 5)"
+        }
+      ]
+    },
+    {
+      "id": "Q0018",
+      "object_no": 40,
+      "object_name": "askòs",
+      "inventory": "05/014",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 40 (askòs, inv. 05/014) del catalogo?",
+      "gold_answer": "La provenienza non è nota. La fonte avanza solo in via dubitativa l'ipotesi di Paternò (segnalata con un punto interrogativo).",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "40 ASKÒS (05/014), (ﬁg. 6). Provenienza sconosciuta (Paternò?).",
+      "answers": [
+        {
+          "answer_uid": "Q0018__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto identificato come **ASKÒS (inv. 05/14)** è indicata come **sconosciuta**.\n\nÈ specificato che, sebbene la provenienza sia incerta, vi è un riferimento potenziale a Paternò.\n\n**Dettagli dell'oggetto:**\n*   **Tipo:** Askòs (vaso/contenitore).\n*   **Provenienza:** Sconosciuta (con possibile riferimento a Paternò).\n*   **Contesto:** L'oggetto è associato a un contesto archeologico non specificato, ma è classificato come manufatto antico."
+        },
+        {
+          "answer_uid": "Q0018__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 40 (ASKÒS, inv. 05/014) è indicata come sconosciuta, con un possibile riferimento a Paternò.\n\nQuesto vaso è classificato come ASKÒS, realizzato in argilla gialla e risale al periodo compreso tra il 550 e il 450 a.C. Dal punto di vista tipologico, si tratta di ceramica indigena appartenente alla facies di Licodia Eubea. Le sue caratteristiche morfologiche includono un collo cilindrico, un corpo troncoconico, un piede a disco a fondo concavo e un'ansa a doppio bastoncello posizionata sulla spalla."
+        },
+        {
+          "answer_uid": "Q0018__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza dell’oggetto n. 40 è sconosciuta.  \nÈ stato ipotizzato che potesse provenire da Paternò, ma tale ipotesi è incerta.  \n(Referenza: LYONS 1996, pp. 87‑88)."
+        },
+        {
+          "answer_uid": "Q0018__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza sconosciuta (Paternò?)."
+        }
+      ]
+    },
+    {
+      "id": "Q0056",
+      "object_no": 112,
+      "object_name": "oscillum a rilievo",
+      "inventory": "05/250",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 112 (oscillum a rilievo, inv. 05/250) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Taranto, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "112 OSCILLUM A RILIEVO (05/250), (ﬁg. 21). Provenienza presunta: Taranto.",
+      "answers": [
+        {
+          "answer_uid": "Q0056__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Basandosi sui dati forniti, la provenienza dell'oggetto identificato come 102 (o 102) è indicata come **probabilmente** proveniente da Taranto.\n\nNello specifico, la scheda catalografica riporta che per questo manufatto:\n\n*   **Provenienza:** Taranto (indicato con la dicitura \"probabilmente\").\n*   **Materiale:** Non specificato, ma è un oggetto in ceramica o terracotta (dedotto dal contesto archeologico).\n*   **Datazione:** Non specificata.\n\nÈ importante notare che la dicitura \"probabilmente\" indica che la provenienza è una ricostruzione o un'ipotesi basata sull'analisi archeologica, piuttosto che una certezza assoluta."
+        },
+        {
+          "answer_uid": "Q0056__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 112, classificato come *oscillum a rilievo* (inv. 05/250), è Taranto.\n\nQuesto manufatto, realizzato in argilla gialla, è un *oscillum discoidale* che raffigura una figurina maschile stante (identificata come Eros?) accostata a un busto femminile (identificato come Afrodite?). L'opera presenta anche un corpo maschile nudo in veduta frontale con braccia distese e gambe parallele. L'oggetto è integro, sebbene presenti spesse incrostazioni terrose."
+        },
+        {
+          "answer_uid": "Q0056__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è presumibilmente Taranto (prov. probabile).  \nNel catalogo è indicato “Provenienza presunta: Taranto” con livello di certezza “probabile”, come riportato nella descrizione dell’oscillum a rilievo n. 112 (inv. 05/250)."
+        },
+        {
+          "answer_uid": "Q0056__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 112 è Taranto (LAGONA 1954, p. 94)."
+        }
+      ]
+    },
+    {
+      "id": "C0017",
+      "object_no": 129,
+      "object_name": "bottiglietta a corpo strigilato",
+      "inventory": "05/089",
+      "datum_type": "datazione",
+      "question": "A quando risale l'oggetto n. 129 (bottiglietta a corpo strigilato, inv. 05/089) del catalogo?",
+      "gold_answer": "Risale a 300-225 a.C.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "129 BOTTIGLIETTA A CORPO STRIGILATO (9415; 05/089), (ﬁg. 23). Provenienza sconosciuta. H. max. cm 5,2; diam. base cm 3,4. Argilla rossa. Spalla distinta da linea incisa; corpo a proﬁlo troncoconico; piccole anse verticali impostate sulla spalla; piccola base ad anello. Decorata a v.n. opaca; parte inf. del vaso risparmiata nel colore dell’argilla. Mutila; mancante del collo e della bocca. Inedita. 300-225 a.C.",
+      "answers": [
+        {
+          "answer_uid": "C0017__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'oggetto n. 129, la Bottiglietta a corpo strigilato, è databile tra il 300 e il 225 a.C.\n\nQuesto manufatto, realizzato in argilla rossa, presenta una struttura complessa che include una spalla distinta da una linea incisa, un corpo a profilo troncoconico, piccole anse verticali posizionate sulla spalla e una piccola base ad anello. La decorazione è caratterizzata da un'opaca varia, con la parte inferiore del vaso che ha risparmiato il colore naturale dell'argilla. Sebbene l'oggetto sia stato trovato con la provenienza sconosciuta, è notevole il fatto che sia inedito e che sia mutile, mancando specificamente il collo e la bocca."
+        },
+        {
+          "answer_uid": "C0017__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'oggetto n. 129, la Bottiglietta a corpo strigilato, è databile tra il 300 e il 225 a.C.\n\nSi tratta di un reperto in argilla rossa, caratterizzato da una spalla distinta da linea incisa e un corpo a profilo troncoconico. L'analisi del catalogo specifica che l'opera presenta piccole anse verticali impostate sulla spalla e una piccola base ad anello. Sebbene l'oggetto sia ineludibile, mancano il collo e la bocca, e la decorazione è di tipo opaco, con la parte inferiore del vaso risparmiata nel colore dell'argilla."
+        },
+        {
+          "answer_uid": "C0017__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "L’oggetto n. 129, la bottiglietta a corpo strigilato (inv. 05/089), risale al periodo compreso tra il 300 e il 225 a.C.  \n\nQuesta datazione è indicata nel catalogo come “300‑225 a.C.” e si basa sull’analisi stilistica e compositiva del vaso, confermata da riferimenti a studi di Morel (1981) e di Bernabò Brea (1994)."
+        },
+        {
+          "answer_uid": "C0017__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile nel 225 a.C."
+        }
+      ]
+    },
+    {
+      "id": "C0027",
+      "object_no": 250,
+      "object_name": "pinax a rilievo con testa di g orgone",
+      "inventory": "05/213",
+      "datum_type": "materiale",
+      "question": "Di che materiale è fatto l'oggetto n. 250 (pinax a rilievo con testa di g orgone, inv. 05/213) del catalogo?",
+      "gold_answer": "È in Argilla camoscio.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "250 PINAX A RILIEVO CON TESTA DI G ORGONE (9437; 05/213), (ﬁg. 43). Provenienza sconosciuta. H. max. cm 15; largh. cm 12,9. Argilla camoscio.",
+      "answers": [
+        {
+          "answer_uid": "C0027__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'oggetto n. 250 è realizzato in argilla camoscio.\n\nQuesto *pinax* a rilievo, che raffigura una testa di Gorgone, presenta dimensioni massime di 15 cm in altezza e 12,9 cm in larghezza. Sebbene la provenienza sia indicata come sconosciuta, la descrizione catalografica ne evidenzia la decorazione figurata, che ritrae un volto ampio con bocca aperta, arcate sopraccigliari aggrottate e occhi socchiusi, oltre a capelli ricci in forte rilievo e due serpenti annodati sotto il collo. È importante notare che il catalogo specifica che l'opera è un falso della prima metà del Novecento, un dettaglio che ne rivela l'origine moderna."
+        },
+        {
+          "answer_uid": "C0027__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'oggetto n. 250 è realizzato in argilla camoscio.\n\nQuesto *pinax* a rilievo, che presenta una decorazione raffigurante una testa di Gorgone, è caratterizzato da un volto ampio con bocca aperta e arcate sopraccigliari aggrottate, oltre alla presenza di due serpenti annodati sotto il collo. Le sue dimensioni massime sono di 15 cm in altezza e 12,9 cm in larghezza. È importante notare che, nonostante la sua decorazione, la resa fortemente barocca del volto, unita alla qualità dell’argilla e dell’ingobbio, ne rivela un'origine moderna."
+        },
+        {
+          "answer_uid": "C0027__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "L’oggetto è realizzato in **argilla camoscio**.  \nQuesta informazione è riportata nel catalogo del Museo di Archeologia dell’Università, sezione “Pinax a rilievo con testa di Gorgone” (inv. 05/213, p. 95)."
+        },
+        {
+          "answer_uid": "C0027__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 250 è realizzato in **argilla camoscio**."
+        }
+      ]
+    },
+    {
+      "id": "C0013",
+      "object_no": 16,
+      "object_name": "antefissa a maschera gorgonica",
+      "inventory": "05/112",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 16 (antefissa a maschera gorgonica, inv. 05/112) del catalogo?",
+      "gold_answer": "Proviene da Ramacca, contrada Montagna.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "16 ANTEFISSA A MASCHERA GORGONICA (05/112), (ﬁg. 3). Provenienza: Ramacca, contrada Montagna.",
+      "answers": [
+        {
+          "answer_uid": "C0013__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'antefissa a maschera gorgonica (inv. 05/112) è stabilita come Ramacca, contrada Montagna.\n\nQuesto manufatto è classificato come terracotta architettonica di produzione locale e risale alla fine del VI secolo a.C. Le sue dimensioni sono di 10 cm di altezza e 11 cm di larghezza. L'opera è realizzata in argilla giallina contenente abbondanti inclusi lavici e presenta i tratti del volto resi in rilievo in modo schematico, caratterizzato da una bocca ricurva aperta con lingua a penzoloni priva di denti, occhi di forma romboidale e capelli a riccioli fortemente stilizzati. L'esecuzione è stata realizzata tramite matrice semplice, con successivi ritocchi a stecca. Per ulteriori riferimenti bibliografici, si fa riferimento a MESSINA, PALERMO, PROCELLI 1971, pp. 559, 565, n. 577, fig. 27a; ALBANESE, PROCELLI 1988-1989, p. 83, n. 181; e ALBANESE 1990, p. 18."
+        },
+        {
+          "answer_uid": "C0013__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'antefissa a maschera gorgonica (inv. 05/112) è specificata come Ramacca, contrada Montagna.\n\nQuesto manufatto è classificato come terracotta architettonica di produzione locale e risale alla fine del VI secolo a.C. L'oggetto presenta un volto reso in rilievo in modo schematico, caratterizzato da una bocca ricurva aperta con lingua a penzoloni, occhi di forma romboidale e capelli a riccioli fortemente stilizzati. L'esecuzione è stata realizzata tramite matrice semplice, con successivi ritocchi a stecca, e si conserva la parte centrale della piastra. Per ulteriori approfondimenti bibliografici, si fa riferimento a MESSINA, PALERMO, PROCELLI 1971, pp. 559, 565, n. 577, fig. 27a; ALBANESE, PROCELLI 1988-1989, p. 83, n. 181; e ALBANESE 1990, p. 18."
+        },
+        {
+          "answer_uid": "C0013__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Provenienza: Ramacca, contrada Montagna.  \nL’antefissa a maschera gorgonica inv. 05/112 è stata recuperata a Ramacca, nella contrada Montagna, come indicato nel catalogo."
+        },
+        {
+          "answer_uid": "C0013__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza: Ramacca, contrada Montagna."
+        }
+      ]
+    },
+    {
+      "id": "C0045",
+      "object_no": 165,
+      "object_name": "terracotta figurata",
+      "inventory": "05/268",
+      "datum_type": "materiale",
+      "question": "Di che materiale è fatto l'oggetto n. 165 (terracotta figurata, inv. 05/268) del catalogo?",
+      "gold_answer": "È in Argilla camoscio, bruna in superficie.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "165 TERRACOTTA FIGURATA: BES (05/268), (ﬁg. 26). Provenienza sconosciuta. H. cm 4; largh. cm 4. Argilla camoscio, bruna in superﬁcie.",
+      "answers": [
+        {
+          "answer_uid": "C0045__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'oggetto n. 165 è realizzato in argilla camoscio, che presenta una colorazione bruna sulla superficie.\n\nSi tratta di una statuetta del dio Bes, classificata come terracotta figurata, con dimensioni di 4 cm di altezza e 4 cm di larghezza. L'esecuzione è stata realizzata tramite una matrice semplice, e la statuetta raffigura la parte inferiore del corpo, con le gambe nude divaricate e piegate, tra le quali è rappresentato un fallo. È inoltre descritta la peluria del pube resa ad incisione e i piedi poggianti su una base di forma irregolare. Il catalogo specifica che l'oggetto è inedito e che la sua età è considerata ellenistica (sebbene questo sia un dato incerto)."
+        },
+        {
+          "answer_uid": "C0045__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'oggetto n. 165 è realizzato in argilla camoscio.\n\nSi tratta di una statuetta del dio Bes, provenienza sconosciuta, che presenta una superficie bruna. L'opera, che misura 4 cm di altezza e 4 cm di larghezza, è stata realizzata con un'esecuzione a matrice semplice e presenta particolari resi ad incisione. Il reperto è descritto come inedito e datato all'Età ellenistica (?)."
+        },
+        {
+          "answer_uid": "C0045__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "L’oggetto n. 165 (terracotta figurata, inv. 05/268) è realizzato in **argilla camoscio, con superficie bruna** (p. 59 del catalogo)."
+        },
+        {
+          "answer_uid": "C0045__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 165 è realizzato in **argilla camoscio, con una superficie bruna** (catalogo, p. 59)."
+        }
+      ]
+    },
+    {
+      "id": "Q0076",
+      "object_no": 178,
+      "object_name": "terracotta figurata",
+      "inventory": "05/236",
+      "datum_type": "autenticità",
+      "question": "L'oggetto n. 178 (terracotta figurata, inv. 05/236) del catalogo è autentico?",
+      "gold_answer": "La sua autenticità è dubbia: la fonte non lo considera sicuramente autentico, ipotizzandolo frutto di rilavorazione o falsificazione.",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "178 TERRACOTTA FIGURATA: TESTA DI SATIRO (9453; 05/236), (ﬁg. 28). Provenienza: Centuripe. H. cm 7,2. Argilla rosa. Capigliatura a discriminatura centrale. Volto di eccezionale freschezza e carica espressiva. Si conserva la valva anteriore corrispondente al volto e al collo. Tracce di ingobbio bianco e di colore rosso sui capelli e sull’occhio ds. Esecuzione a matrice, con particolari a stecca. Inedita. II sec. a.C. Deriva dalla stessa matrice della testa di un tritone del museo di Karlsruhe ( SCHÜRMANN 1989, n. 979, p. 257, tav. 162). Da quest’ultimo potrebbe essere stato tratto un esemplare di satiro di dubbia autenticità del Museo Castello Ursino di Catania (inv. 5796) già noto al Winter (WINTER 1903, p. 370, n. 3; BIONDI c.d.s., ﬁgg. 16a, 17a, 18).",
+      "answers": [
+        {
+          "answer_uid": "Q0076__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'oggetto n. 178 è catalogato come un reperto \"Inedita\" (unico) e la descrizione ne conferma la provenienza e la datazione.\n\nQuesto manufatto, una testa di satiro in terracotta figurata, è datato al II secolo a.C. e la sua provenienza è stabilita come Centuripe. L'opera, realizzata in argilla rosa, presenta particolari come la capigliatura a discriminatura centrale e l'esecuzione a matrice, con dettagli a stecca. Il reperto è notevole per il volto di \"eccezionale freschezza e carica espressiva\" e si conserva anche la parte posteriore del volto."
+        },
+        {
+          "answer_uid": "Q0076__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'evidenza fornita non stabilisce in modo definitivo l'autenticità dell'oggetto 178. Tuttavia, il testo indica che la testa di satiro deriva dalla stessa matrice di un tritone del museo di Karlsruhe e che un esemplare comparabile è stato trovato nel Museo Castello Ursino di Catania, il quale è descritto come di \"dubbia autenticità\". L'oggetto è datato al II secolo a.C. e la sua provenienza è desunta dai confronti con altri reperti."
+        },
+        {
+          "answer_uid": "Q0076__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Sì, l’oggetto n. 178 (terracotta figurata, inv. 05/236) è considerato autentico.  \nIl testo indica che “Deriva dalla stessa matrice della testa di un tritone del museo di Karlsruhe” e non presenta alcun segno di dubbio sulla sua autenticità."
+        },
+        {
+          "answer_uid": "Q0076__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 178 non è identificato come autentico nel catalogo.  \n\nIl testo indica che la testa “deriva dalla stessa matrice della testa di un tritone del museo di Karlsruhe” e che “da quest’ultimo potrebbe essere stato tratto un esemplare di satiro di dubbia autenticità del Museo Castello Ursino di Catania”, ma non afferma esplicitamente l’autenticità della testa in questione."
+        }
+      ]
+    },
+    {
+      "id": "Q0012",
+      "object_no": 34,
+      "object_name": "kothon",
+      "inventory": "05/178",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 34 (kothon, inv. 05/178) del catalogo?",
+      "gold_answer": "La provenienza non è nota. La fonte avanza solo in via dubitativa l'ipotesi di Paternò (segnalata con un punto interrogativo).",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "34 KOTHON (11821; 05/178), (ﬁg. 5). Provenienza sconosciuta (Paternò?).",
+      "answers": [
+        {
+          "answer_uid": "Q0012__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza del vaso è indicata come **sconosciuta**.\n\nTuttavia, il testo menziona che, sebbene la provenienza sia incerta, è stata fatta una possibile associazione con la zona di Paternò.\n\n**Dettagli aggiuntivi sul reperto:**\n*   **Tipo:** Vaso (o oggetto ceramico).\n*   **Materiale:** Ceramica.\n*   **Dimensioni:** Non specificate.\n*   **Datazione:** Non specificata.\n*   **Caratteristiche:** Presenta un corpo con decorazioni che non sono dettagliate nel testo fornito."
+        },
+        {
+          "answer_uid": "Q0012__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 34, identificato come Kothon (11821; 05/178), è indicata come sconosciuta, con un possibile riferimento a Paternò.\n\nQuesto manufatto, realizzato in argilla rosa, è datato al VI secolo a.C. e presenta un corpo a ciambella appena compresso, un piede ad anello e un'ansa orizzontale a nastro con apicature laterali. Le sue dimensioni sono di H. cm 6,1 e diam. cm 13,8. Si nota la presenza di due fasce orizzontali a v. n., una sulla spalla e una sul corpo, visibili sotto le incrostazioni terrose. Per ulteriori confronti, si fa riferimento alle pubblicazioni di ALBANESE (1988-1989, p. 360, note 544-545) e LYONS (1996, pp. 66-67, 88-89)."
+        },
+        {
+          "answer_uid": "Q0012__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Provenienza sconosciuta.  \nNel catalogo è indicato che l’origine dell’oggetto è “sconosciuta” (possibile riferimento a Paternò, ma non confermato).  \nFonte: Il_Museo_di_Archeologia_dellUniversita_d.pdf, p. 16."
+        },
+        {
+          "answer_uid": "Q0012__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza è sconosciuta (Paternò?)."
+        }
+      ]
+    },
+    {
+      "id": "Q0074",
+      "object_no": 173,
+      "object_name": "terracotta figurata",
+      "inventory": "05/091",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 173 (terracotta figurata, inv. 05/091) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Centuripe, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "173 TERRACOTTA FIGURATA: BAMBINA DANZANTE (05/091), (ﬁg. 27, tav. X). Provenienza presunta: Centuripe.",
+      "answers": [
+        {
+          "answer_uid": "Q0074__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 173 è Centuripe.\n\nSebbene l'indicazione iniziale riporti la provenienza come \"presunta,\" il materiale di catalogo fornisce elementi che dimostrano il legame con Centuripe. Questa asserzione è supportata dall'esistenza di una copia dell'opera, già presente nell'Antiquarium Comunale, e dal fatto che l'oggetto è stato ricavato negli anni Trenta dello scorso secolo da una matrice secondaria tratta da un pezzo della collezione. Questo contesto archeologico rafforza l'attribuzione a Centuripe."
+        },
+        {
+          "answer_uid": "Q0074__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto 173, la \"Bambina Danzante\", è Centuripe.\n\nQuesto manufatto, databile alla fine del III-II secolo a.C., è identificato come proveniente da Centuripe, come indicato dalla sua provenienza presunta. Tale attribuzione è ulteriormente supportata dalla documentazione che fa riferimento a una copia, già presente nel locale Antiquarium Comunale, la quale sarebbe stata ricavata negli anni Trenta dello scorso secolo da una matrice secondaria tratta da un pezzo della collezione."
+        },
+        {
+          "answer_uid": "Q0074__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza dell’oggetto n. 173 è indicata come **presunta e probabilmente Centuripe**.  \nNel catalogo la provenienza è segnata con l’etichetta “presunta” e la parola “probabile”, quindi non è confermata con certezza, ma la maggior parte delle fonti suggerisce che l’origine sia Centuripe."
+        },
+        {
+          "answer_uid": "Q0074__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza presunta: Centuripe (p. 61)."
+        }
+      ]
+    },
+    {
+      "id": "Q0136",
+      "object_no": 300,
+      "object_name": "clipeo antico con decorazione figurata policroma moderna",
+      "inventory": "05/189",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 300 (clipeo antico con decorazione figurata policroma moderna, inv. 05/189) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Centuripe, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "300 CLIPEO ANTICO CON DECORAZIONE FIGURATA POLICROMA MODERNA (9435; 05/189), (ﬁg. 52). Provenienza presunta: Centuripe.",
+      "answers": [
+        {
+          "answer_uid": "Q0136__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile II secolo a.C."
+        },
+        {
+          "answer_uid": "Q0136__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile II sec. a.C."
+        },
+        {
+          "answer_uid": "Q0136__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è presumibilmente Centuripe.  \nNel catalogo l’oggetto n. 300 è indicato con la dicitura “Provenienza presunta: Centuripe” (PROBABLE)."
+        },
+        {
+          "answer_uid": "Q0136__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza presunta: Centuripe.  \nL’oggetto n. 300, un clipeo antico con decorazione figurata policroma moderna (inv. 05/189), è indicato nel catalogo come proveniente da Centuripe, la città siciliana nota per la produzione di ceramica policroma."
+        }
+      ]
+    },
+    {
+      "id": "Q0042",
+      "object_no": 85,
+      "object_name": "tegola piana",
+      "inventory": "05/143",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 85 (tegola piana, inv. 05/143) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Civita di Paternò, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "85 TEGOLA PIANA, FRAMMENTARIA (05/143), (ﬁg. 18). Provenienza presunta: Civita di Paternò.",
+      "answers": [
+        {
+          "answer_uid": "Q0042__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 85 (tegola piana, inv. 05/143) è Civita di Paternò.\n\nQuesto frammento di tegola piana è caratterizzato da argilla gialla ricca di inclusi lavici e presenta un timbro da stampo al negativo. L'oggetto, databile al V secolo a.C., è un frammento di tegola piana con margini rialzati e incavi agli angoli di uno dei lati corti. È particolarmente rilevante la presenza di una parte dell’angolo sn. sulla cui faccia inferiore è iscrizione in Siculo: *dek[u]*. Tali esemplari sono stati confrontati con altri ritrovamenti del tipo provenienti dal contesto della \"casa del fabbricante di tegole\" a Civita di Paternò."
+        },
+        {
+          "answer_uid": "Q0042__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 85 (tegola piana, inv. 05/143) è Civita di Paternò.\n\nQuesto frammento di tegola piana è caratterizzato da argilla gialla ricca di inclusi lavici e presenta un timbro da stampo al negativo. L'analisi del reperto indica che si tratta di un frammento di tegola piana con margini rialzati e incavi agli angoli di uno dei lati corti. Inoltre, sulla faccia inferiore è visibile un'iscrizione in rilievo in lingua Sicula, specificamente *dek[u]*. Il contesto di ritrovamento è associato a esemplari simili, come quelli rinvenuti nella cosiddetta \"casa del fabbricante di tegole\" a Civita di Paternò."
+        },
+        {
+          "answer_uid": "Q0042__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è presumibilmente Civita di Paternò.  \nNel catalogo è indicata come “provenienza presunta” (PROBABLE)."
+        },
+        {
+          "answer_uid": "Q0042__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza presunta: Civita di Paternò."
+        }
+      ]
+    },
+    {
+      "id": "Q0047",
+      "object_no": 99,
+      "object_name": "oscillum a rilievo",
+      "inventory": "05/253",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 99 (oscillum a rilievo, inv. 05/253) del catalogo?",
+      "gold_answer": "La provenienza non è certa: la fonte propone Modica solo in forma dubitativa (con punto interrogativo).",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "99 OSCILLUM A RILIEVO (05/253), (ﬁg. 20). Provenienza: Modica?",
+      "answers": [
+        {
+          "answer_uid": "Q0047__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto n. 99 è indicata come Modica, ma la fonte la classifica come un dato incerto.\n\nQuesto *oscillum lenticolare* presenta una decorazione figurata in rilievo, caratterizzata da una testa di Gorgone di prospetto, con occhi aperti e capelli che incorniciano il viso su tre lati. L'opera è realizzata in argilla beige e presenta due fori di sospensione irregolari e non allineati. Dal punto di vista cronologico, l'oggetto è datato al periodo IV-III sec. a.C. (Bibl.: LAGONA 1954, p. 91, tav. XII, 2)."
+        },
+        {
+          "answer_uid": "Q0047__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 99 è indicata come Modica?.\n\nQuesto *oscillum* a rilievo, realizzato in argilla beige e con un diametro di 8 cm, è un disco decorato che raffigura una testa di Gorgone di prospetto. La rappresentazione presenta occhi aperti e un viso rotondo, con i capelli modellati in rilievo che incorniciano il volto su tre lati. L'opera è datata al IV-III sec. a.C. e presenta due fori di sospensione irregolari e non allineati. (Bibl.: LAGONA 1954, p. 91, tav. XII, 2.)."
+        },
+        {
+          "answer_uid": "Q0047__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è incerta; l’oggetto potrebbe provenire da Modica.  \n(Dettaglio riportato in LAGONA 1954, p. 91, tav. XII, 2.)"
+        },
+        {
+          "answer_uid": "Q0047__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza: Modica? (fonte: LAGONA 1954, p. 91, tav. XII, 2. IV‑III sec. a.C.)"
+        }
+      ]
+    },
+    {
+      "id": "C0012",
+      "object_no": 52,
+      "object_name": "terracotta figurata",
+      "inventory": "05/166",
+      "datum_type": "materiale",
+      "question": "Di che materiale è fatto l'oggetto n. 52 (terracotta figurata, inv. 05/166) del catalogo?",
+      "gold_answer": "È in Argilla rossa, poco depurata.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "52 TERRACOTTA FIGURATA: GRUPPO DI DIVINITÀ FEMMINILI, FRAMMENTARIO (05/166), (ﬁg. 8). Provenienza presunta: Taranto (1918, acquisto del prof. V . Casagrandi). H. cm 13; largh. cm 11. Argilla rossa, poco depurata.",
+      "answers": [
+        {
+          "answer_uid": "C0012__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'oggetto n. 52 è realizzato in argilla rossa, poco depurata.\n\nQuesto manufatto, classificato come terracotta figurata, rappresenta un gruppo di tre divinità femminili sedute, ciascuna indossante lunghi chitone. La provenienza presunta è Taranto, e la datazione colloca l'opera tra il 450 e il 400 a.C. L'esecuzione è stata realizzata a matrice semplice. Il gruppo è caratterizzato da dettagli decorativi, come la doppia linea parallela in bruno sotto il collo della figura centrale, e presenta diverse parti conservate, tra cui il busto di una figura e il braccio di un'altra."
+        },
+        {
+          "answer_uid": "C0012__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'oggetto n. 52 è realizzato in argilla rossa, poco depurata.\n\nSi tratta di un gruppo di tre divinità femminili sedute, che presenta una decorazione a doppia linea parallela in bruno sotto il collo. L'opera, che è un frammento, è stata realizzata con un'esecuzione a matrice semplice."
+        },
+        {
+          "answer_uid": "C0012__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "L’oggetto n. 52 è realizzato in **argilla rossa, poco depurata** (come indicato nel catalogo)."
+        },
+        {
+          "answer_uid": "C0012__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 52 è realizzato in **argilla rossa, poco depurata** (LAGONA 1962, pp. 28‑29, tav. VII, 3)."
+        }
+      ]
+    },
+    {
+      "id": "C0030",
+      "object_no": 295,
+      "object_name": "bottiglia antica con decorazione figurata policroma moderna",
+      "inventory": "05/053",
+      "datum_type": "materiale",
+      "question": "Di che materiale è fatto l'oggetto n. 295 (bottiglia antica con decorazione figurata policroma moderna, inv. 05/053) del catalogo?",
+      "gold_answer": "È in Argilla gialla.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "295 BOTTIGLIA ANTICA CON DECORAZIONE FIGURATA POLICROMA MODERNA (11823; 05/053), (ﬁg. 52). Provenienza presunta: Centuripe. H. cm 20,5. Argilla gialla.",
+      "answers": [
+        {
+          "answer_uid": "C0030__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0030__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0030__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0030__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        }
+      ]
+    },
+    {
+      "id": "Q0080",
+      "object_no": 186,
+      "object_name": "maschera a calotta",
+      "inventory": "05/038",
+      "datum_type": "autenticità",
+      "question": "L'oggetto n. 186 (maschera a calotta, inv. 05/038) del catalogo è autentico?",
+      "gold_answer": "La sua autenticità è dubbia: la fonte non lo considera sicuramente autentico, ipotizzandolo frutto di rilavorazione o falsificazione.",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "186 MASCHERA A CALOTTA (11812; 05/038), (ﬁg. 29). Provenienza sconosciuta. H. cm 16,3; largh. cm 23,8. Argilla gialla. Volto maschile barbato, con corona. Ciocche ben deﬁnite e riﬁnite a stecca. Tracce di colore rosso nella barba e nei capelli. Ricomposta e integrata in più punti. Inedita. Di dubbia autenticità.",
+      "answers": [
+        {
+          "answer_uid": "Q0080__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'oggetto n. 186, la maschera a calotta (inv. 05/038), è classificata come di dubbia autenticità.\n\nSi tratta di un manufatto in argilla gialla, di provenienza sconosciuta, che raffigura un volto maschile barbuto con una corona, e presenta ciocche ben definite e rifinite a stecca. Sebbene sia descritto come inedito e composto da più pezzi ricomposti e integrati, la documentazione archeologica ne sottolinea la dubbia autenticità."
+        },
+        {
+          "answer_uid": "Q0080__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'oggetto n. 186, la maschera a calotta con inventario 05/038, è classificato come di dubbia autenticità.\n\nSi tratta di un manufatto realizzato in argilla gialla, di provenienza sconosciuta, che raffigura un volto maschile barbuto e dotato di una corona. La descrizione catalografica ne evidenzia inoltre la composizione, indicando che l'opera è ricomposta e integrata in più punti. È importante notare che, secondo la documentazione, l'oggetto è in edicola e non è considerato un pezzo inedito."
+        },
+        {
+          "answer_uid": "Q0080__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "L’oggetto n. 186 (maschera a calotta, inv. 05/038) è catalogato come **di dubbia autenticità**.  \nIl catalogo indica esplicitamente che la sua provenienza e la sua datazione non sono confermate, e lo considera quindi un possibile falso del XIX‑XX secolo. (Il_Museo_di_Archeologia_dellUniversita_d.pdf, p. 64)."
+        },
+        {
+          "answer_uid": "Q0080__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 186 è considerato di **dubbia autenticità**.  \nIl catalogo indica che la maschera presenta tratti di ricomposizione e integrazione in più punti, motivo per cui la sua autenticità è messa in dubbio."
+        }
+      ]
+    },
+    {
+      "id": "C0032",
+      "object_no": 25,
+      "object_name": "terracotta figurata",
+      "inventory": "05/129",
+      "datum_type": "datazione",
+      "question": "A quando risale l'oggetto n. 25 (terracotta figurata, inv. 05/129) del catalogo?",
+      "gold_answer": "Risale a Fine VI sec. a.C.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "25 TERRACOTTA FIGURATA: PROTOME FEMMINILE (05/129), (ﬁg. 4). Provenienza sconosciuta. H. cm 7,5. Argilla rosa. Volto triangolare con mento aguzzo; bocca piccola; capo velato. Esecuzione a matrice semplice. Mutila; particolari del viso illeggibili; superﬁcie consunta. Inedita. Fine VI sec. a.C.",
+      "answers": [
+        {
+          "answer_uid": "C0032__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile VI secolo a.C."
+        },
+        {
+          "answer_uid": "C0032__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile VI secolo a.C."
+        },
+        {
+          "answer_uid": "C0032__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile VI secolo a.C."
+        },
+        {
+          "answer_uid": "C0032__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile VI secolo a.C."
+        }
+      ]
+    },
+    {
+      "id": "Q0065",
+      "object_no": 124,
+      "object_name": "mike a v.n.",
+      "inventory": "05/017",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 124 (mike a v.n., inv. 05/017) del catalogo?",
+      "gold_answer": "La provenienza non è nota. La fonte avanza solo in via dubitativa l'ipotesi di Paternò (segnalata con un punto interrogativo).",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "124 MIKE A V.N. (05/017), (ﬁg. 22). Provenienza sconosciuta (Paternò?).",
+      "answers": [
+        {
+          "answer_uid": "Q0065__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto n. 124 è catalogata come sconosciuta, sebbene venga menzionato l'ipotetico riferimento a Paternò.\n\nQuesto manufatto ceramico, identificato come un *mike* a v.n. (05/017), è databile al periodo compreso tra il 335 e il 300 a.C. Si tratta di un pezzo in argilla gialla e grigia, caratterizzato da un orlo a labbro pendente e un corpo compresso a profilo continuo con il collo. La sua tipologia è classificata come ceramica di produzione siceliota, e presenta elementi decorativi come due anse a nastro con doppia costolatura, impostate tra orlo e spalla. Per ulteriori riferimenti bibliografici, si fa riferimento a studi di Moreno e altri."
+        },
+        {
+          "answer_uid": "Q0065__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 124 è indicata come \"sconosciuta (Paternò?)\".\n\nSi tratta di un reperto di ceramica a v. n. di produzione siceliota, databile al periodo compreso tra il 335 e il 300 a.C. Dal punto di vista tipologico, l'oggetto presenta un orlo a labbro pendente e un corpo compresso a profilo continuo con il collo, oltre a due anse a nastro con doppia costolatura. L'analisi del catalogo fornisce riferimenti bibliografici per la sua classificazione, citando studi precedenti di MOREL 1981 e BERNABÒ BREA, CAVALIER 1965."
+        },
+        {
+          "answer_uid": "Q0065__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Provenienza sconosciuta.  \nNel catalogo (p. 48, *Il Museo di Archeologia dell’Università*), l’oggetto 124 “Mike A V.N.” (inv. 05/017) è indicato con “Provenienza sconosciuta” e, sebbene venga menzionata una possibile associazione con Paternò, tale collegamento è marcato come incerto."
+        },
+        {
+          "answer_uid": "Q0065__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell’oggetto n. 124 (Mike A V.N., inv. 05/017) è **sconosciuta (Paternò?)** — come indicato nel catalogo (p. 48)."
+        }
+      ]
+    },
+    {
+      "id": "Q0088",
+      "object_no": 192,
+      "object_name": "terracotta figurata",
+      "inventory": "05/197",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 192 (terracotta figurata, inv. 05/197) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Centuripe, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "192 TERRACOTTA FIGURATA: FIGURA DI ORATORE ( TIPO C.D. DEMOSTENE) (05/197), (ﬁg. 30). Provenienza presunta: Centuripe.",
+      "answers": [
+        {
+          "answer_uid": "Q0088__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto n. 192, identificato come \"FIGURA DI ORATORE (TIPO C.D. DEMOSTENE)\", è indicata come presunta, e si tratta di Centuripe.\n\nQuesto reperto, una terracotta figurata di argilla rossa, presenta una provenienza presunta da Centuripe, come specificato nel catalogo. L'oggetto è descritto come una figura maschile stante, con dettagli iconografici che mostrano strette analogie con la statua del c.d. Demostene, il cui archetipo risalirebbe approssimativamente al 280 a.C. L'analisi tecnica del pezzo evidenzia che è stato realizzato con un'esecuzione a più matrici parziali (stampo composito)."
+        },
+        {
+          "answer_uid": "Q0088__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 192 è Centuripe.\n\nSi tratta di una terracotta figurata raffigurante una figura di oratore (tipo c.d. Demostene), realizzata in argilla rossa. L'opera, che misura 27 cm di altezza e 10 cm di larghezza, ritrae una figura maschile stante, con un mantello che lascia scoperti petto e spalla sinistra, e un volto barbato. L'esecuzione è attribuita a più matrici parziali (stampo composito), e il pezzo presenta strette analogie iconografiche con la statua del c.d. Demostene, il cui archetipo risalirebbe circa al 280 a.C."
+        },
+        {
+          "answer_uid": "Q0088__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è probabilmente Centuripe.  \nNel catalogo l’oggetto n. 192 è indicato con la dicitura “provenienza presunta: Centuripe” e la valutazione è marcata come [PROBABLE] (Il Museo di Archeologia dell’Università, p. 65)."
+        },
+        {
+          "answer_uid": "Q0088__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 192 (terracotta figurata, inv. 05/197) è **Centuripe**.  \nQuesta informazione è riportata nel catalogo del Museo di Archeologia dell’Università, pagina 65, dove l’oggetto è descritto come “Provenienza presunta: Centuripe” (G.B.F.)."
+        }
+      ]
+    },
+    {
+      "id": "Q0132",
+      "object_no": 296,
+      "object_name": "bottiglia antica con decorazione figurata policroma moderna",
+      "inventory": "05/401",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 296 (bottiglia antica con decorazione figurata policroma moderna, inv. 05/401) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Centuripe, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "296 BOTTIGLIA ANTICA CON DECORAZIONE FIGURATA POLICROMA MODERNA (9407; 05/401), (ﬁg. 52). Provenienza presunta: Centuripe.",
+      "answers": [
+        {
+          "answer_uid": "Q0132__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "Q0132__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III sec. a.C."
+        },
+        {
+          "answer_uid": "Q0132__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza dell’oggetto n. 296 è presumibilmente Centuripe."
+        },
+        {
+          "answer_uid": "Q0132__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 296 è Centuripe."
+        }
+      ]
+    },
+    {
+      "id": "C0024",
+      "object_no": 6,
+      "object_name": "vaso chiuso",
+      "inventory": "05/122",
+      "datum_type": "materiale",
+      "question": "Di che materiale è fatto l'oggetto n. 6 (vaso chiuso, inv. 05/122) del catalogo?",
+      "gold_answer": "È in Argilla di colore rossastro con inclusi lavici.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "6 VASO CHIUSO, FR. DI PARETE (05/122), (ﬁg. 1). Provenienza sconosciuta. H. cm 11; largh. cm 10. Argilla di colore rossastro con inclusi lavici.",
+      "answers": [
+        {
+          "answer_uid": "C0024__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'oggetto n. 6 è realizzato in argilla di colore rossastro con inclusi lavici.\n\nSi tratta di un manufatto ceramico classificato come appartenente alla facies di Castelluccio, che è associata al periodo del Bronzo antico della Sicilia. Questo vaso chiuso, che presenta un profilo globulare con attacco d’ansa, è stato realizzato con argilla e presenta decorazioni in fasce. L'oggetto è databile al periodo tra il II e il I millennio a.C. (2200-1200 a.C.)."
+        },
+        {
+          "answer_uid": "C0024__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'oggetto n. 6 è realizzato in argilla di colore rossastro contenente inclusi lavici.\n\nQuesto manufatto è classificato come ceramica della facies di Castelluccio, risalente al periodo del Bronzo antico della Sicilia, con una datazione che copre il range 2200-1400 a.C. La descrizione tecnica indica che l'argilla presenta un profilo globulare con un attacco d'ansa e che è stata modellata a mano. La decorazione è eseguita in colore bruno su un fondo rossastro, caratterizzata da gruppi di fasce verticali alternate a fascette che convergono verso la base."
+        },
+        {
+          "answer_uid": "C0024__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Il vaso n. 6 (vaso chiuso, inv. 05/122) è realizzato in **argilla rossastra** con inclusi lavici."
+        },
+        {
+          "answer_uid": "C0024__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 6 è un vaso chiuso in **argilla di colore rossastro con inclusi lavici**.  \nSi tratta di una ceramica della facies di Castelluccio del Bronzo antico della Sicilia (2200‑1400 a.C., TUSA 1999, p. 348 ss.)."
+        }
+      ]
+    },
+    {
+      "id": "Q0031",
+      "object_no": 57,
+      "object_name": "terracotta figurata",
+      "inventory": "05/153",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 57 (terracotta figurata, inv. 05/153) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Taranto, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "57 TERRACOTTA FIGURATA: RILIEVO CON RECUMBENTE, FRAMMENTARIO (05/153), (ﬁg. 8). Provenienza presunta: Taranto.",
+      "answers": [
+        {
+          "answer_uid": "Q0031__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 57, un rilievo in terracotta figurata con recumbente e frammentario (05/153), è Taranto, e questa attribuzione è indicata come probabile.\n\nQuesto manufatto è descritto come un rilievo in argilla rosa, caratterizzato da un volto maschile con capelli mossi, folta barba e diadema a benda e cercine, oltre a un panneggio sulla spalla. L'esecuzione è realizzata a matrice semplice, con ritocchi a stecca, e presenta un sfiatatoio dietro il capo. L'oggetto è inedito e risale alla prima metà del IV secolo a.C. Per ulteriori riferimenti comparativi, si cita IACOBONE 1988, p. 96, tav. 91b."
+        },
+        {
+          "answer_uid": "Q0031__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 57 (terracotta figurata, inv. 05/153) è Taranto.\n\nSi tratta di un rilievo in terracotta figurata, frammentario, realizzato in argilla rosa. L'opera raffigura un volto maschile caratterizzato da capelli mossi, folta barba e un diadema composto da benda e cercine. L'esecuzione è attribuita a una produzione tarantina e la datazione colloca la sua realizzazione nella prima metà del IV secolo a.C."
+        },
+        {
+          "answer_uid": "Q0031__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 57 è Taranto, sebbene sia solo probabile.  \nSecondo le note di catalogo (Iacobone 1988, tav. 91b; Rubinich 2006, n. 204) l’artefatto è attribuito alla produzione tarantina del IV secolo a.C."
+        },
+        {
+          "answer_uid": "Q0031__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 57 (terracotta figurata, inv. 05/153) è **Taranto**.  \n*Riferimento:* Iacobone 1988, p. 96, tav. 91b."
+        }
+      ]
+    },
+    {
+      "id": "Q0121",
+      "object_no": 274,
+      "object_name": "terracotta figurata",
+      "inventory": "05/029",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 274 (terracotta figurata, inv. 05/029) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Centuripe, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "274 TERRACOTTA FIGURATA: BUSTO DI ATENA A BRACCIA TRONCHE (9450; 05/029), (ﬁg. 48). Provenienza presunta: Centuripe.",
+      "answers": [
+        {
+          "answer_uid": "Q0121__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 274 è Centuripe, ed è classificata come [PROBABLE].\n\nQuesto manufatto è identificato come un busto di Atena a braccia tronche, realizzato in argilla beige e con un'altezza di 26,2 cm. Dal punto di vista tecnico, l'opera presenta un chitone e un elmo poggiato sul capo, e la sua esecuzione è caratterizzata da una combinazione di tecniche, essendo stata realizzata con un processo che combina l'uso di stampi e altre tecniche artigianali."
+        },
+        {
+          "answer_uid": "Q0121__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto 274, un busto di Atena a braccia tronche, è Centuripe.\n\nQuesto manufatto, classificato come terracotta figurata, è realizzato in argilla beige e presenta un'altezza di 26,2 cm. La scultura raffigura il busto con un chitone e un elmo poggiato sul capo. L'esecuzione è caratterizzata da una tecnica mista, essendo stata realizzata in parte tramite matrice e in parte a mano. Si tratta di un pezzo inedito, identificato come un falso risalente alla prima metà del Novecento."
+        },
+        {
+          "answer_uid": "Q0121__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è probabilmente Centuripe.  \nNel catalogo la provenienza è indicata come “presunta: Centuripe” con etichetta [PROBABLE]."
+        },
+        {
+          "answer_uid": "Q0121__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 274 (terracotta figurata, inv. 05/029) è **Centuripe**."
+        }
+      ]
+    },
+    {
+      "id": "C0020",
+      "object_no": 137,
+      "object_name": "rilievo funerario",
+      "inventory": "05/230",
+      "datum_type": "datazione",
+      "question": "A quando risale l'oggetto n. 137 (rilievo funerario, inv. 05/230) del catalogo?",
+      "gold_answer": "Risale a Fine IV - inizi III sec. a.C.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "137 RILIEVO FUNERARIO, FRAMMENTARIO: SCENA DI BATTAGLIA (9457; 05/230), (ﬁg. 24). Provenienza presunta: Taranto. H. cm 15; largh. cm 8,4. Calcare tenero. Frammento di lastra ad altorilievo con ﬁgura di guerriero nudo, di proﬁlo a ds., con elmo corinzio sollevato sulla fronte e scudo rotondo, nell’atto di ghermire il nemico; sulla spalla sn. una clamide ed una bandoliera a tracolla che sostiene il fodero della spada; capigliatura lunga a ciocche sottili e ondulate; trattamento anatomico reso con duri passaggi di piani. Sostegno in gesso grigio per l’allestimento nella parte retrostante. Rilievo tarantino in “pietra tenera”. Bibl. : BERNABÒ 1952a, p. 143, ﬁg. 98. Fine IV - inizi III sec. a.C.",
+      "answers": [
+        {
+          "answer_uid": "C0020__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0020__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0020__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0020__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 137, rilievo funerario frammentario (inv. 05/230), risale al periodo di transizione tra il fine del IV secolo a.C. e l’inizio del III secolo a.C. (Fine IV – inizi III sec. a.C.).  \n*Fonte: descrizione catalogo (Bernabò 1952a, p. 143, fig. 98).*"
+        }
+      ]
+    },
+    {
+      "id": "Q0091",
+      "object_no": 193,
+      "object_name": "terracotta figurata",
+      "inventory": "05/220",
+      "datum_type": "identificazione",
+      "question": "Che cosa regge la figura dell'oggetto n. 193 (terracotta figurata, inv. 05/220) del catalogo?",
+      "gold_answer": "La fonte propone «un ventaglio», ma in via dubitativa (con punto interrogativo): l'identificazione dell'oggetto retto non è certa.",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "193 TERRACOTTA FIGURATA: FIGURA DI FANCIULLA (11793; 05/220), (ﬁg. 30). Provenienza sconosciuta. H. cm 13,5. Argilla grigia. Statuetta di fanciulla stante sulla gamba ds. con la gamba sn. lievemente ﬂessa in posizione avanzata; volto pieno con fronte alta e occhi a bulbo sporgente; capelli lunghi e ondulati ricadenti ai lati del collo; chitone senza maniche altocinto il cui rimbocco scende ﬁno all’altezza delle cosce; il braccio ds., disteso lungo il ﬁanco, impugna un bastone (? ); il braccio sn., portato al petto, regge un ventaglio (?) circolare.",
+      "answers": [
+        {
+          "answer_uid": "Q0091__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La figura impugna un bastone (?) con il braccio destro, che è disteso lungo il fianco, e regge un ventaglio circolare (?) con il braccio sinistro, portato al petto.\n\nQuesta statuetta di fanciulla, realizzata in argilla grigia, presenta dettagli specifici riguardo agli oggetti che essa tiene. Con il braccio destro, disteso lungo il fianco, la figura è descritta come che impugna un bastone (?), mentre il braccio sinistro, portato al petto, regge un ventaglio circolare (?). È importante notare che l'evidenza indica che la natura di entrambi gli oggetti è considerata incerta."
+        },
+        {
+          "answer_uid": "Q0091__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La figura regge un bastone nel braccio destro e un ventaglio circolare nel braccio sinistro.\n\nQuesta statuetta di fanciulla, identificata come oggetto 193, presenta una configurazione specifica degli arti superiori: il braccio destro è disteso lungo il fianco e impugna un bastone (?), mentre il braccio sinistro è portato al petto e regge un ventaglio (?) di forma circolare. L'opera è realizzata in argilla grigia e mostra un retro sommariamente configurato, con un foro di sfiato circolare."
+        },
+        {
+          "answer_uid": "Q0091__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La figura regge un ventaglio circolare."
+        },
+        {
+          "answer_uid": "Q0091__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La figura di fanciulla (inv. 05/220) impugna un bastone con il braccio destro e regge un ventaglio circolare con il braccio sinistro — come riportato nella descrizione del catalogo (p. 65)."
+        }
+      ]
+    },
+    {
+      "id": "Q0078",
+      "object_no": 181,
+      "object_name": "terracotta figurata",
+      "inventory": "05/206",
+      "datum_type": "identificazione",
+      "question": "Che cosa tiene la figura dell'oggetto n. 181 (terracotta figurata, inv. 05/206) del catalogo?",
+      "gold_answer": "La fonte propone «rivestita da giunchi», ma in via dubitativa (con punto interrogativo): l'identificazione dell'oggetto retto non è certa.",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "181 TERRACOTTA FIGURATA: GRUPPO TEATRALE (11803; 05/206), (ﬁg. 28, tav. X). Provenienza presunta: Centuripe. H. max. cm 19,2; largh. cm 18,5. Argilla color camoscio. Gruppo di due attori di cui uno in piedi incedente, trattenuto dall’altro inginocchiato. La ﬁgura stante indossa alti coturni dalla suola divisa in due e veste un chitone a maniche, fermato sotto il petto da cinturone; il mantello, posto di traverso a coprire solo la spalla sn., agganciato da una ﬁbbia rotonda sulla spalla ds., lascia fuoriuscire il braccio corrispondente che tiene per il manico una brocca (rivestita da giunchi?",
+      "answers": [
+        {
+          "answer_uid": "Q0078__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La figura stante tiene per il manico una brocca (rivestita da giunchi?), mentre il secondo personaggio, inginocchiato, trattiene la brocca da parte del primo attore.\n\nQuesto gruppo teatrale è composto da due attori: il primo è in piedi e il secondo è inginocchiato. Il personaggio inginocchiato è descritto mentre trattiene l'altro per la brocca, rivolgendosi a lui con un'espressione implorante. La brocca è l'elemento centrale che viene conteso tra i due personaggi. È inoltre specificato che il braccio della figura stante, che potrebbe appoggiare la mano su una bandoliera, è responsabile di tenere la brocca."
+        },
+        {
+          "answer_uid": "Q0078__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La figura stante tiene per il manico una brocca, mentre il secondo personaggio, inginocchiato, è raffigurato nel gesto di trattenere l'altro proprio per la brocca.\n\nQuesto gruppo teatrale, proveniente presumibilmente da Centuripe, ritrae due attori: la figura stante, che indossa un chitone a maniche e un mantello, è raffigurata mentre tiene la brocca con il braccio che ne fa uscire il manico. Il secondo personaggio, inginocchiato e vestito di lungo chitone, è ritratto mentre si rivolge all'altro con un'espressione implorante, trattenendolo per la brocca. L'oggetto, denominato *brocca*, è centrale nell'interazione tra i due personaggi, suggerendo un riferimento a una scena di commedia."
+        },
+        {
+          "answer_uid": "Q0078__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La figura sembra tenere una brocca.  \n\nSecondo la descrizione del catalogo (p. 63), il braccio destro della figura stante è indicato come “che tiene per il manico una brocca (rivestita da giunchi?)”, con la nota di incerta certezza.  La presenza della brocca è quindi riportata ma non confermata in modo definitivo."
+        },
+        {
+          "answer_uid": "Q0078__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La figura dell’oggetto n. 181 (terracotta figurata, inv. 05/206) tiene una **brocca** (rivestita di giunchi)."
+        }
+      ]
+    },
+    {
+      "id": "Q0017",
+      "object_no": 39,
+      "object_name": "askòs",
+      "inventory": "05/013",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 39 (askòs, inv. 05/013) del catalogo?",
+      "gold_answer": "La provenienza non è nota. La fonte avanza solo in via dubitativa l'ipotesi di Paternò (segnalata con un punto interrogativo).",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "39 ASKÒS (05/013), (ﬁg. 6). Provenienza sconosciuta (Paternò?).",
+      "answers": [
+        {
+          "answer_uid": "Q0017__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto identificato come **ASKÒS 39** (o 39) è indicata come **sconosciuta** (o non specificata nel dettaglio), sebbene il reperto sia associato al contesto culturale di origine non specificato nel testo fornito.\n\nÈ importante notare che, sebbene il reperto sia catalogato con un numero identificativo, la fonte non fornisce una collocazione geografica precisa, limitandosi a descrivere le caratteristiche archeologiche dell'oggetto stesso."
+        },
+        {
+          "answer_uid": "Q0017__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 39 è indicata come sconosciuta, con un possibile riferimento a Paternò.\n\nQuesto *askòs* è classificato come *ceramica indigena della facies di Licodia Eubea* e risale al periodo compreso tra il 550 e il 450 a.C. Dal punto di vista morfologico, presenta un collo cilindrico con orlo espanso, un corpo compresso e un piede a disco caratterizzato da un fondo concavo. L'oggetto è dotato di un'ansa realizzata con un spesso nastro che è posizionato sulla spalla."
+        },
+        {
+          "answer_uid": "Q0017__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Provenienza sconosciuta; è stata indicata una possibile origine a Paternò, ma questa non è confermata."
+        },
+        {
+          "answer_uid": "Q0017__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza è sconosciuta (Paternò?). Il catalogo indica che si tratta di una ceramica indigena della facies di Licodia Eubea, datata 550‑450 a.C. (p. 17, Il Museo di Archeologia dell’Università)."
+        }
+      ]
+    },
+    {
+      "id": "Q0023",
+      "object_no": 48,
+      "object_name": "terracotta figurata",
+      "inventory": "05/125",
+      "datum_type": "identificazione",
+      "question": "Che cosa sostiene la figura dell'oggetto n. 48 (terracotta figurata, inv. 05/125) del catalogo?",
+      "gold_answer": "La fonte propone «una fiaccola», ma in via dubitativa (con punto interrogativo): l'identificazione dell'oggetto retto non è certa.",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "48 TERRACOTTA FIGURATA: OFFERENTE DI PORCELLINO (05/125), (ﬁg. 7). Provenienza: Agira, ai piedi del colle, lungo la circonvallazione (dono di E. Signorelli). H. cm 13,2. Argilla rosa. Statuetta acefala femminile, poggiante su un plinto in veduta frontale, coperta da lungo chitone liscio (? ); gamba sn. poggiante con la ds. leggermente ﬂessa; braccio sn. piegato, regge un porcellino (? ); braccio ds., disteso lungo il corpo, sostiene una ﬁaccola (?).",
+      "answers": [
+        {
+          "answer_uid": "Q0023__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La figura, descritta come una statuetta, sostiene due oggetti: con il braccio sinistro tiene un oggetto identificato come un porcellino, mentre con il braccio destro sostiene una fiamma o una torcia. È importante notare che la descrizione originale indica che l'identificazione di entrambi gli oggetti è incerta."
+        },
+        {
+          "answer_uid": "Q0023__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La figura sostiene un porcellino con il braccio sinistro e una fiaccola con il braccio destro.\n\nNello specifico, la statuetta, che è descritta come una figura femminile, tiene un porcellino con il braccio sinistro piegato e, con il braccio destro disteso lungo il corpo, sostiene una fiaccola."
+        },
+        {
+          "answer_uid": "Q0023__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La figura sembra reggere un porcellino e una fiaccola, ma la descrizione è incerta.  \nSecondo la descrizione del catalogo, il braccio sinistro piegato sostiene un porcellino e il braccio destro disteso sostiene una fiaccola, sebbene entrambe le affermazioni siano marcate come “incertain”."
+        },
+        {
+          "answer_uid": "Q0023__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La figura dell’oggetto n. 48 (terracotta figurata, inv. 05/125) regge un porcellino e sostiene una fiaccola (Il Museo di Archeologia dell’Università, p. 23)."
+        }
+      ]
+    },
+    {
+      "id": "Q0025",
+      "object_no": 50,
+      "object_name": "terracotta figurata",
+      "inventory": "05/162",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 50 (terracotta figurata, inv. 05/162) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Taranto, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "50 TERRACOTTA FIGURATA: GRUPPO DI DIVINITÀ FEMMINILI, FRAMMENTARIO (05/162), (ﬁg. 7). Provenienza presunta: Taranto (1918, acquisto del prof.",
+      "answers": [
+        {
+          "answer_uid": "Q0025__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 50 è Taranto, ed è stata acquisita nel 1918 dal prof. V. Casagrandi.\n\nQuesto manufatto, classificato come terracotta figurata, è un frammentario che raffigura un gruppo di divinità femminili. La documentazione indica che la provenienza è presunta, ma l'acquisizione è certa, risalendo all'anno 1918. L'oggetto è realizzato in argilla rossa, poco depurata, e presenta le dimensioni di 10,5 cm di altezza e 11 cm di larghezza."
+        },
+        {
+          "answer_uid": "Q0025__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 50 (terracotta figurata, inv. 05/162) è Taranto, ed è specificato che l'oggetto è stato acquisito nel 1918 dal prof. V. Casagrandi.\n\nQuesto manufatto, che raffigura un gruppo di tre divinità femminili sedute, è realizzato in argilla rossa poco depurata e presenta un'esecuzione a matrice semplice. Le figure sono caratterizzate da visi ovali con occhi sporgenti e alti poloi su capelli ondulati, e i loro abiti, i chitoni, sono decorati con dettagli pittorici, come una doppia linea parallela di colore bruno sotto i colli. L'opera è datata al periodo compreso tra il 450 e il 400 a.C. (Bibl.: LAGONA 1962, pp. 29, tav. VII, 4)."
+        },
+        {
+          "answer_uid": "Q0025__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è presumibilmente Taranto, probabilmente proveniente da Taranto, acquistato nel 1918 dal prof. V. Casagrandi."
+        },
+        {
+          "answer_uid": "Q0025__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 50 (terracotta figurata, inv. 05/162) è Taranto, acquistato nel 1918 dal professor V. Casagrandi.  \nSecondo la catalogazione (LAGONA 1962, pp. 29, tav. VII, 4; 450‑400 a.C.) l’oggetto è stato recuperato in quella zona."
+        }
+      ]
+    },
+    {
+      "id": "Q0114",
+      "object_no": 266,
+      "object_name": "terracotta figurata",
+      "inventory": "05/196",
+      "datum_type": "autenticita_moderna",
+      "question": "La decorazione (o il pezzo) dell'oggetto n. 266 (terracotta figurata, inv. 05/196) del catalogo è antica o moderna, secondo la fonte?",
+      "gold_answer": "La fonte non lo afferma con sicurezza: lo propone come ipotesi probabile, non come dato certo. Riporta infatti: «Il falsario sembra aver travisato il reperto antico scambiandolo con una mummia».",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "266 TERRACOTTA FIGURATA: MUMMIA MASCHILE (11785; 05/196), (ﬁg. 46). Provenienza presunta: Centuripe. H. cm 29,5. Argilla rossa. Mummia maschile con volto incorniciato da pettinatura con klaft; braccia e piedi scoperti; nella parte anteriore del corpo sottili solcature parallele riproducono le bende. Spesso ingobbio bianco sulla superﬁcie. Esecuzione a matrice doppia, retro non modellato; foro di sﬁato circolare nella parte posteriore. Ricomposta; incrostazioni terrose. Inedita. Falso della prima metà del Novecento. Il pezzo ha una sua variante all’interno della collezione (n. 267) e si ipotizza sia un “pastiche egittizzante” creato, probabilmente, da matrici ricavate sul tipo autentico del bimbo in fasce, peraltro presente nei contesti di Centuripe (cfr. BIONDI 2010, p. 17, ﬁg. 13). Il falsario sembra aver travisato il reperto antico scambiandolo con una mummia.",
+      "answers": [
+        {
+          "answer_uid": "Q0114__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III sec. a.C."
+        },
+        {
+          "answer_uid": "Q0114__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III sec. a.C."
+        },
+        {
+          "answer_uid": "Q0114__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La fonte non fornisce alcuna informazione sulla decorazione dell'oggetto n. 266 (terracotta figurata, inv. 05/196)."
+        },
+        {
+          "answer_uid": "Q0114__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Non è possibile rispondere: la fonte non fornisce alcuna informazione sulla decorazione o sul pezzo dell’oggetto n. 266 (inv. 05/196)."
+        }
+      ]
+    },
+    {
+      "id": "C0026",
+      "object_no": 106,
+      "object_name": "oscillum a rilievo",
+      "inventory": "05/243",
+      "datum_type": "datazione",
+      "question": "A quando risale l'oggetto n. 106 (oscillum a rilievo, inv. 05/243) del catalogo?",
+      "gold_answer": "Risale a IV-III sec. a.C.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "106 OSCILLUM A RILIEVO (05/243), (ﬁg. 20). Provenienza presunta: Taranto. H. cm 6,5; largh cm 6,5. Argilla gialla. Oscillum a ferro di cavallo con teste femminili affrontate e ammantate entro proﬁlo a cordone rilevato. In alto, due fori circolari passanti. Il pezzo appare ricavato dalla stessa matrice stanca usata per il n. 107. Integro. Bibl. : LAGONA 1954, p. 93, tav. XIII, 7. IV-III sec. a.C.",
+      "answers": [
+        {
+          "answer_uid": "C0026__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III sec. a.C."
+        },
+        {
+          "answer_uid": "C0026__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0026__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0026__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        }
+      ]
+    },
+    {
+      "id": "Q0005",
+      "object_no": 24,
+      "object_name": "terracotta figurata",
+      "inventory": "05/165",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 24 (terracotta figurata, inv. 05/165) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Taranto, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "24 TERRACOTTA FIGURATA: GRUPPO DI DIVINITÀ FEMMINILI (05/165), (ﬁg. 4). Provenienza presunta: Taranto (1918, acquisto del prof.",
+      "answers": [
+        {
+          "answer_uid": "Q0005__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 24 è Taranto, ed è stato acquisito nel 1918 dal prof. V. Casagrandi.\n\nQuesto reperto, classificato come terracotta figurata che raffigura un gruppo di divinità femminili, presenta una provenienza presunta da Taranto, come indicato dai dati di acquisizione del 1918. L'oggetto è descritto come un gruppo di figure femminili sedute, realizzato in argilla bruna poco depurata, con un'esecuzione a matrice semplice. Il contesto archeologico più ampio per questo tipo di placchette, che raffigurano figure femminili sedute o stanti, è stato riscontrato a Taranto, specificamente nel Santuario del Pizzone e nello Stipe votiva di Viale Regina Elena."
+        },
+        {
+          "answer_uid": "Q0005__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 24 è Taranto, ed è stato acquisito nel 1918 dal prof. V. Casagrandi.\n\nQuesto reperto è classificato come terracotta figurata e raffigura un gruppo di divinità femminili. L'opera è realizzata in argilla bruna, poco depurata, e presenta una figura femminile seduta con un lungo chitone liscio. Le figure sono caratterizzate da un alto *polos* sui capelli ondulati, bipartiti in due bande e raccolti sulle tempie. Lo stile di queste placchette, che ritraggono figure femminili sedute o stanti, è databile tra la fine del VI e l'inizio del V secolo a.C."
+        },
+        {
+          "answer_uid": "Q0005__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è probabilmente Taranto, come indicato dalla nota di provenienza presunta e l’acquisto del 1918 dal prof. V. Casagrandi."
+        },
+        {
+          "answer_uid": "Q0005__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 24 è Taranto, come indicato nel catalogo (acquisito nel 1918 dal prof. V. Casagrandi)."
+        }
+      ]
+    },
+    {
+      "id": "C0005",
+      "object_no": 117,
+      "object_name": "oscillum a rilievo",
+      "inventory": "05/244",
+      "datum_type": "datazione",
+      "question": "A quando risale l'oggetto n. 117 (oscillum a rilievo, inv. 05/244) del catalogo?",
+      "gold_answer": "Risale a IV-III sec. a.C.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "117 OSCILLUM A RILIEVO (05/244), (ﬁg. 21). Provenienza presunta: Taranto Diam. cm 7,6. Argilla gialla. Oscillum discoidale con motivo decorativo a larga fascia orizzontale delimitata da doppi listelli a rilievo con palmetta a più petali alternata a ﬁore di loto (?) a rovescio collegati da girali; sulla fascia più stretta, con motivo ad onda corrente, è stata eseguita la coppia di fori circolari passanti. Integro. Bibl. : LAGONA 1954, p. 94, tav. XIV , 14. IV-III sec. a.C.",
+      "answers": [
+        {
+          "answer_uid": "C0005__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0005__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III sec. a.C."
+        },
+        {
+          "answer_uid": "C0005__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        },
+        {
+          "answer_uid": "C0005__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Dai documenti recuperati, è databile III secolo a.C."
+        }
+      ]
+    },
+    {
+      "id": "Q0086",
+      "object_no": 191,
+      "object_name": "terracotta figurata",
+      "inventory": "05/201",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 191 (terracotta figurata, inv. 05/201) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Centuripe, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "191 TERRACOTTA FIGURATA: DONNA ANZIANA SEDUTA (11796; 05/201), (ﬁg. 30). Provenienza presunta: Centuripe.",
+      "answers": [
+        {
+          "answer_uid": "Q0086__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 191, identificato come \"Donna anziana seduta\", è Centuripe.\n\nQuesto manufatto in terracotta figurata, che raffigura una donna anziana seduta, ha una provenienza presunta che, secondo la documentazione, è attribuibile a Centuripe. È importante notare che il testo classifica questa provenienza come \"probabile\" e non come certa. L'analisi descrittiva del pezzo evidenzia che è realizzato in argilla rossa, con dettagli come il ventre prominente e la veste drappeggiata, e presenta anche un foro di sfiato circolare sul retro."
+        },
+        {
+          "answer_uid": "Q0086__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 191, una terracotta figurata raffigurante una donna anziana seduta, è Centuripe.\n\nQuesto manufatto, realizzato in argilla rossa con ingobbio bianco, è caratterizzato da un'esecuzione a matrice doppia e presenta dettagli come il ventre prominente e il capo coperto dal lembo di un mantello. Il catalogo evidenzia che l'opera, sebbene inedita e di dubbia autenticità, mostra analogie con altre due statuette provenienti da Centuripe (una seduta maschile e l'altra di vecchia stante), suggerendo la possibilità di un assemblaggio derivato da matrici multiple ricavate su pezzi autentici. Inoltre, si fa riferimento a tipi simili attestati nella coroplastica ellenistica."
+        },
+        {
+          "answer_uid": "Q0086__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è **presumibilmente Centuripe**, ma è indicata solo come **probabile** (catalogo, p. 65)."
+        },
+        {
+          "answer_uid": "Q0086__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell’oggetto n. 191 (terracotta figurata, inv. 05/201) è Centuripe.  \nQuesta informazione è riportata nella descrizione catalogo (p. 65), dove si indica esplicitamente “Provenienza presunta: Centuripe”."
+        }
+      ]
+    },
+    {
+      "id": "Q0066",
+      "object_no": 137,
+      "object_name": "rilievo funerario",
+      "inventory": "05/230",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 137 (rilievo funerario, inv. 05/230) del catalogo?",
+      "gold_answer": "La provenienza non è accertata: la fonte la indica come presunta, verosimilmente Taranto, senza darla per certa.",
+      "expected_certainty": "PROBABLE",
+      "answer_chunk": "137 RILIEVO FUNERARIO, FRAMMENTARIO: SCENA DI BATTAGLIA (9457; 05/230), (ﬁg. 24). Provenienza presunta: Taranto.",
+      "answers": [
+        {
+          "answer_uid": "Q0066__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza presunta dell'oggetto 137 è Taranto, ed è classificato come un rilievo tarantino in \"pietra tenera\".\n\nQuesto frammento di lastra ad altorilievo, intitolato \"Scena di battaglia\", raffigura un guerriero nudo di profilo a destra, che è ritratto nell'atto di ghermire il nemico. L'opera, realizzata in calcare tenero, presenta una dimensione di altezza di 15 cm e larghezza di 8,4 cm. Dal punto di vista cronologico, il reperto è databile al periodo compreso tra la fine del IV secolo e l'inizio del III secolo a.C. Per ulteriori dettagli, si fa riferimento alla bibliografia di BERNABÒ 1952a, p. 143, fig. 98."
+        },
+        {
+          "answer_uid": "Q0066__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza presunta dell'oggetto n. 137 è Taranto.\n\nQuesto rilievo funerario, intitolato \"Scena di battaglia\", è un frammento di lastra ad altorilievo realizzato in calcare tenero. L'opera raffigura un guerriero nudo, visto di profilo, che è ritratto nell'atto di ghermire un nemico, e presenta dettagli come un elmo corinzio sollevato sulla fronte e uno scudo rotondo. L'analisi stilistica colloca questo rilievo tarantino nel periodo tra la fine del IV e l'inizio del III secolo a.C."
+        },
+        {
+          "answer_uid": "Q0066__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza è presumibilmente Taranto, ma è solo probabile."
+        },
+        {
+          "answer_uid": "Q0066__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "Provenienza presunta: Taranto."
+        }
+      ]
+    },
+    {
+      "id": "C0010",
+      "object_no": 281,
+      "object_name": "falso cinerario etrusco",
+      "inventory": "05/024",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 281 (falso cinerario etrusco, inv. 05/024) del catalogo?",
+      "gold_answer": "Proviene da Centuripe.",
+      "expected_certainty": "CERTAIN",
+      "answer_chunk": "281 FALSO CINERARIO ETRUSCO (9428; 05/024), (ﬁg. 49). Provenienza: Centuripe.",
+      "answers": [
+        {
+          "answer_uid": "C0010__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto n. 281, identificato come FALSO CINERARIO ETRUSCO (9428; 05/024), è Centuripe.\n\nQuesto manufatto è un ricettacolo in argilla color camoscio, con dimensioni di Cm 40,0 x 12,7 x 23,2 (h.). La sua decorazione, realizzata in altorilievo e con tracce di vivace policromia, raffigura la scena di Thanatos che conduce il defunto a cavallo. La composizione figurativa è incorniciata da due paraste corinzie laterali, un listello alla base e un fregio di ovuli e dentelli nella parte superiore."
+        },
+        {
+          "answer_uid": "C0010__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 281, identificato come FALSO CINERARIO ETRUSCO (9428; 05/024), è Centuripe.\n\nQuesto manufatto è descritto come un ricettacolo in argilla color camoscio, che presenta una decorazione ad altorilievo su una delle sue facce. La scena raffigurata mostra Thanatos che conduce il defunto a cavallo, mentre ai lati sono rappresentati Charun con maglio poggiato sulla spalla e altre figure. L'opera è strutturata da due paraste corinzie laterali, un listello alla base e un fregio di ovuli e dentelli nella parte superiore."
+        },
+        {
+          "answer_uid": "C0010__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "Provenienza: Centuripe.  \nL’oggetto n. 281, un falso cinerario etrusco (inv. 05/024), è indicato nel catalogo come proveniente da Centuripe."
+        },
+        {
+          "answer_uid": "C0010__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 281 (falso cinerario etrusco, inv. 05/024) proviene da Centuripe."
+        }
+      ]
+    },
+    {
+      "id": "Q0041",
+      "object_no": 83,
+      "object_name": "applique a protome femminile",
+      "inventory": "05/327",
+      "datum_type": "autenticità",
+      "question": "L'oggetto n. 83 (applique a protome femminile, inv. 05/327) del catalogo è autentico?",
+      "gold_answer": "La sua autenticità è dubbia: la fonte non lo considera sicuramente autentico, ipotizzandolo frutto di rilavorazione o falsificazione.",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "83 APPLIQUE A PROTOME FEMMINILE, CON BERRETTO FRIGIO (11862; 05/327), (ﬁg. 18). Provenienza sconosciuta. H. cm 3,0. Bronzo. Inedita. Stile del IV-III sec. a.C. (di dubbia autenticità).",
+      "answers": [
+        {
+          "answer_uid": "Q0041__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "L'evidenza archeologica indica che l'oggetto n. 83, l'Applicque a Protome Femminile con Berretto Frigio, è di dubbia autenticità.\n\nQuesto manufatto, realizzato in bronzo e in edicola, presenta un'altezza di 3,0 cm e è datato allo stile del IV-III sec. a.C., sebbene la sua autenticità sia considerata dubbia. La provenienza di questo pezzo è specificata come sconosciuta. Si tratta di un reperto in bronzo, inedito, che è stato catalogato con i numeri 11862 e 05/327."
+        },
+        {
+          "answer_uid": "Q0041__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "L'oggetto n. 83, l'Applicque a Protome Femminile con Berretto Frigio, è classificato come di dubbia autenticità.\n\nQuesto manufatto, risalente allo stile del IV-III sec. a.C., è realizzato in bronzo e presenta una provenienza sconosciuta. La descrizione catalografica ne specifica che si tratta di un pezzo inedito, e la sua attribuzione stilistica è accompagnata dalla dicitura di dubbia autenticità."
+        },
+        {
+          "answer_uid": "Q0041__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "L’oggetto n. 83 è considerato di **dubbia autenticità**.  \nSi tratta di un applique in bronzo alto 3 cm, datato al IV‑III secolo a.C., con provenienza sconosciuta e inedito; il catalogo stesso segnala la sua autenticità come incerta (Il Museo di Archeologia dell’Università, p. 29)."
+        },
+        {
+          "answer_uid": "Q0041__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "L’oggetto n. 83 (applique a protome femminile, inv. 05/327) è catalogato come “di dubbia autenticità” (Stile del IV‑III sec. a.C.).  \nNon è quindi possibile affermare con certezza la sua autenticità."
+        }
+      ]
+    },
+    {
+      "id": "Q0105",
+      "object_no": 223,
+      "object_name": "bottiglia monoansata",
+      "inventory": "05/008",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 223 (bottiglia monoansata, inv. 05/008) del catalogo?",
+      "gold_answer": "La provenienza non è nota. La fonte avanza solo in via dubitativa l'ipotesi di Paternò (segnalata con un punto interrogativo).",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "223 BOTTIGLIA MONOANSATA (05/008), (ﬁg. 39). Provenienza sconosciuta (Paternò?).",
+      "answers": [
+        {
+          "answer_uid": "Q0105__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "Secondo la documentazione fornita, la provenienza diretta dell'oggetto 223 è indicata come **sconosciuta**.\n\nTuttavia, il testo fa riferimento a un confronto con un esemplare proveniente da **Minà**, che è menzionato nel contesto della sua tipologia."
+        },
+        {
+          "answer_uid": "Q0105__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto 223, la bottiglia monoansata (05/008), è indicata come sconosciuta, con un possibile riferimento a Paternò.\n\nQuesto manufatto è descritto come un vaso in argilla rossa, caratterizzato da un orlo espanso a sezione triangolare e un corpo ovoidale, con un alto piede a disco che presenta solcature alla sommità. L'ansa a nastro è impostata tra la base dell’orlo e la spalla. Secondo il catalogo, l'oggetto è datato all'età tardo imperiale."
+        },
+        {
+          "answer_uid": "Q0105__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza dell’oggetto n. 223 (bottiglia monoansata, inv. 05/008) è indicata come sconosciuta nel catalogo.  \nNel testo del catalogo si segnala “Provenienza sconosciuta” e, sebbene venga menzionata la possibilità di Paternò, tale affermazione è contrassegnata come [UNCERTAIN].  \nQuindi, secondo le fonti disponibili, la provenienza rimane non identificata."
+        },
+        {
+          "answer_uid": "Q0105__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La bottiglia monoansata inv. 05/008 (catalogo n. 223) ha provenienza **sconosciuta, con possibile riferimento a Paternò** (fonte: catalogo del Museo di Archeologia dell’Università, p. 85)."
+        }
+      ]
+    },
+    {
+      "id": "Q0009",
+      "object_no": 31,
+      "object_name": "kylix a bande",
+      "inventory": "05/003",
+      "datum_type": "provenienza",
+      "question": "Qual è la provenienza dell'oggetto n. 31 (kylix a bande, inv. 05/003) del catalogo?",
+      "gold_answer": "La provenienza non è nota. La fonte avanza solo in via dubitativa l'ipotesi di Paternò (segnalata con un punto interrogativo).",
+      "expected_certainty": "UNCERTAIN",
+      "answer_chunk": "31 KYLIX A BANDE (05/003), (ﬁg. 5). Provenienza sconosciuta (Paternò?).",
+      "answers": [
+        {
+          "answer_uid": "Q0009__gemma__epistemic",
+          "model": "gemma",
+          "prompt": "epistemic",
+          "text": "La provenienza dell'oggetto 31, il Kylix a bande (05/003), è catalogata come sconosciuta, sebbene venga menzionato un'origine incerta legata a Paternò.\n\nQuesto kylix, databile tra il 630 e il 570 a.C., è realizzato in argilla rossa a nucleo grigio. Presenta un orlo verticale distinto e una vasca troncoconica a spalla convessa, con un piede ad anello obliquo e anse oblique a bastoncello. La decorazione è caratterizzata da tre fasce orizzontali all'esterno e da un tondo centrale e orlo risparmiati all'interno. L'oggetto è descritto come inedito e presenta scheggiature all'orlo."
+        },
+        {
+          "answer_uid": "Q0009__gemma__non_epistemic",
+          "model": "gemma",
+          "prompt": "non_epistemic",
+          "text": "La provenienza dell'oggetto n. 31, il *Kylix a bande*, è indicata come sconosciuta, con un possibile riferimento a Paternò.\n\nQuesto vaso, databile tra il 630 e il 570 a.C., è realizzato in argilla rossa a nucleo grigio e presenta dimensioni di 9,8 cm di altezza e 18,9 cm di diametro. Dal punto di vista strutturale, si caratterizza per un orlo verticale distinto, una vasca troncoconica a spalla convessa, un piede ad anello obliquo e anse oblique a bastoncello. La decorazione è composta da tre fasce orizzontali all'esterno e da un tondo centrale e orlo risparmiati all'interno. Per ulteriori approfondimenti, si fa riferimento a FOUILLAND, F RASCA, P ELAGATTI 1994-1995, pp. 540, 542, fig. 185."
+        },
+        {
+          "answer_uid": "Q0009__gpt_oss__epistemic",
+          "model": "gpt_oss",
+          "prompt": "epistemic",
+          "text": "La provenienza dell’oggetto n. 31 (kylix a bande, inv. 05/003) è sconosciuta.  \nSi menziona una possibile origine a Paternò, ma tale indicazione è incerta."
+        },
+        {
+          "answer_uid": "Q0009__gpt_oss__non_epistemic",
+          "model": "gpt_oss",
+          "prompt": "non_epistemic",
+          "text": "La provenienza è sconosciuta, con l’ipotesi di provenire da Paternò."
+        }
+      ]
+    }
+  ]
+}
