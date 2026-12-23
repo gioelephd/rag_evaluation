@@ -1,0 +1,89 @@
+{
+  "seed": 20261223,
+  "source": "ACL 2027 v5 experiment (acl_generation/outputs), 100-question subset",
+  "n_questions": 90,
+  "n_answers_per_question": 5,
+  "n_annotators": 5,
+  "show_gold": true,
+  "coverage": 2,
+  "coverage_per_question_ok": true,
+  "questions_per_annotator": {
+    "V5-7EJA": 36,
+    "V5-29VD": 36,
+    "V5-FYG4": 36,
+    "V5-6KK4": 36,
+    "V5-W2NL": 36
+  },
+  "estimated_minutes_per_annotator": 162,
+  "class_distribution": {
+    "CERTAIN": 24,
+    "PROBABLE": 33,
+    "UNCERTAIN": 33
+  },
+  "museum_distribution": {
+    "Cleveland": 25,
+    "MAUC": 35,
+    "Getty": 30
+  },
+  "questions_per_model": {
+    "qwen4": 15,
+    "nemolight": 15,
+    "nemosuper": 15,
+    "gemma12": 15,
+    "gemma31": 15,
+    "qwen38next": 15
+  },
+  "questions_per_model_level": {
+    "gemma12|CERTAIN": 4,
+    "gemma12|PROBABLE": 5,
+    "gemma12|UNCERTAIN": 6,
+    "gemma31|CERTAIN": 4,
+    "gemma31|PROBABLE": 6,
+    "gemma31|UNCERTAIN": 5,
+    "nemolight|CERTAIN": 4,
+    "nemolight|PROBABLE": 5,
+    "nemolight|UNCERTAIN": 6,
+    "nemosuper|CERTAIN": 4,
+    "nemosuper|PROBABLE": 5,
+    "nemosuper|UNCERTAIN": 6,
+    "qwen38next|CERTAIN": 4,
+    "qwen38next|PROBABLE": 6,
+    "qwen38next|UNCERTAIN": 5,
+    "qwen4|CERTAIN": 4,
+    "qwen4|PROBABLE": 6,
+    "qwen4|UNCERTAIN": 5
+  },
+  "questions_per_model_museum": {
+    "gemma12|Cleveland": 3,
+    "gemma12|Getty": 6,
+    "gemma12|MAUC": 6,
+    "gemma31|Cleveland": 5,
+    "gemma31|Getty": 5,
+    "gemma31|MAUC": 5,
+    "nemolight|Cleveland": 5,
+    "nemolight|Getty": 4,
+    "nemolight|MAUC": 6,
+    "nemosuper|Cleveland": 4,
+    "nemosuper|Getty": 5,
+    "nemosuper|MAUC": 6,
+    "qwen38next|Cleveland": 4,
+    "qwen38next|Getty": 4,
+    "qwen38next|MAUC": 7,
+    "qwen4|Cleveland": 4,
+    "qwen4|Getty": 6,
+    "qwen4|MAUC": 5
+  },
+  "pairs": {
+    "V5-7EJA+V5-29VD": 9,
+    "V5-7EJA+V5-FYG4": 9,
+    "V5-7EJA+V5-6KK4": 9,
+    "V5-7EJA+V5-W2NL": 9,
+    "V5-29VD+V5-FYG4": 9,
+    "V5-29VD+V5-6KK4": 9,
+    "V5-29VD+V5-W2NL": 9,
+    "V5-FYG4+V5-6KK4": 9,
+    "V5-FYG4+V5-W2NL": 9,
+    "V5-6KK4+V5-W2NL": 9
+  },
+  "total_ratings": 900
+}

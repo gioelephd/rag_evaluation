@@ -2,3 +2,7 @@
 data/_local_results.json
 __pycache__/
 *.pyc
+data*/_local_progress.json
+data*/_local_results.json
+.streamlit/*.json
+.DS_Store

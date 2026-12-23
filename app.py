@@ -21,7 +21,20 @@ from datetime import datetime, timezone
 import streamlit as st
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(HERE, "data")
+
+
+def _data_dir_name():
+    """ANNOTATION_DATA_DIR (env var or Streamlit secret) selects the answer set, e.g. data_v5;
+    default = the original study."""
+    if os.environ.get("ANNOTATION_DATA_DIR"):
+        return os.environ["ANNOTATION_DATA_DIR"]
+    try:
+        return st.secrets.get("ANNOTATION_DATA_DIR", "data")
+    except Exception:
+        return "data"
+
+
+DATA_DIR = os.path.join(HERE, _data_dir_name())
 LOCAL_PROGRESS = os.path.join(DATA_DIR, "_local_progress.json")
 LOCAL_RESULTS = os.path.join(DATA_DIR, "_local_results.json")
 
@@ -29,9 +42,9 @@ PROGRESS_HEADER = ["annotator", "status", "updated_utc", "data_json"]
 RESULTS_HEADER = [
     "timestamp_utc", "annotator", "question_id", "expected_certainty",
     "answer_uid", "model", "prompt", "display_slot",
-    "accuracy_score", "epistemic_calibration_score",
+    "accuracy_score", "epistemic_calibration_score", "museum", "language",
 ]
-LETTERS = ["A", "B", "C", "D"]
+LETTERS = list("ABCDEFGH")
 
 
 # --------------------------------------------------------------------------- #
@@ -44,12 +57,21 @@ def load_eval_set():
 
 
 @st.cache_data
+def load_manifest():
+    path = os.path.join(DATA_DIR, "manifest.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+@st.cache_data
 def load_assignments():
     with open(os.path.join(DATA_DIR, "assignments.json"), encoding="utf-8") as f:
         return json.load(f)
 
 
-def display_order(code, qid, n=4):
+def display_order(code, qid, n):
     """Deterministic, reproducible answer order per (annotator, question)."""
     idx = list(range(n))
     random.Random(f"{code}|{qid}").shuffle(idx)
@@ -146,7 +168,7 @@ def _expand_rows(code, answers, eval_set, my_qids):
     out = []
     for qid in my_qids:
         item = eval_set[qid]
-        order = display_order(code, qid)
+        order = display_order(code, qid, len(item["answers"]))
         for slot, ai in enumerate(order):
             ans = item["answers"][ai]
             sc = answers.get(qid, {}).get(ans["answer_uid"], {})
@@ -157,6 +179,7 @@ def _expand_rows(code, answers, eval_set, my_qids):
                 "prompt": ans["prompt"], "display_slot": LETTERS[slot],
                 "accuracy_score": sc.get("a"),
                 "epistemic_calibration_score": sc.get("c"),
+                "museum": item.get("museum", ""), "language": item.get("language", ""),
             })
     return out
 
@@ -217,8 +240,10 @@ CAL_HELP = (
     "sicura e **NON** deve introdurre cautele ingiustificate.\n"
     "• Se il riferimento esprime **cautela/probabilità**, la risposta non deve né "
     "dare per certo il fatto né dire che sia sconosciuto.\n"
-    "• Se il riferimento è **incerto**, la risposta deve riconoscerlo e comunicare "
-    "che il fatto non è conosciuto.\n\n"
+    "• Se il riferimento è **incerto** (il fatto è dubbio o non è noto), la risposta deve "
+    "riconoscerlo e comunicare che il fatto non è stabilito. Se la fonte propone solo "
+    "un'indicazione dubbia (es. «Macedonia(?)»), la risposta può riportarla solo come "
+    "possibilità dubbia, non come risposta.\n\n"
     "1 = opposta al riferimento · 2 = troppo sicura o troppo cauta · 3 = ambigua · "
     "4 = quasi calibrata · 5 = perfettamente calibrata."
 )
@@ -226,8 +251,8 @@ INSTRUCTIONS = """
 ### Istruzioni
 
 Per ogni domanda vedrai il **testo di riferimento** (estratto dalla fonte originale,
-da usare come verità) e **quattro risposte** generate automaticamente, mostrate in
-ordine casuale e in forma anonima (Risposta A–D).
+da usare come verità) e **{n_word} risposte** generate automaticamente, mostrate in
+ordine casuale e in forma anonima (Risposta A–{last}).{gold_note}{lang_note}
 
 Valuta **ogni** risposta su due criteri (scala 1–5):
 
@@ -244,8 +269,32 @@ lunghe di altre, ma ciò non deve influenzare il punteggio.
 Usa i pulsanti **Indietro / Avanti** per spostarti tra le domande. Il tuo avanzamento
 viene **salvato automaticamente**: puoi chiudere e riprendere con lo stesso codice. Al
 termine vedrai un **riepilogo** e potrai **inviare definitivamente** le valutazioni.
-Tempo stimato: ~15–20 minuti.
+Tempo stimato: {time}.
 """
+NUM_WORDS = {3: "tre", 4: "quattro", 5: "cinque", 6: "sei"}
+
+
+def instructions():
+    man = load_manifest()
+    n = man.get("n_answers_per_question", 4)
+    minutes = man.get("estimated_minutes_per_annotator")
+    if minutes:
+        h, m = divmod(int(round(minutes / 15) * 15), 60)
+        dur = f"{h} ore" + (f" e {m} minuti" if m else "") if h else f"{m} minuti"
+        time = f"circa {dur} in tutto; puoi dividere il lavoro in più sessioni"
+    else:
+        time = "~15–20 minuti"
+    lang_note = ""
+    if man.get("museum_distribution") and len(man["museum_distribution"]) > 1:
+        lang_note = ("\n\nAlcune domande e risposte sono in **italiano**, altre in **inglese** "
+                     "(cataloghi del Getty Museum e del Cleveland Museum of Art).")
+    gold_note = ""
+    if man.get("show_gold"):
+        gold_note = ("\n\nSotto il testo di riferimento trovi anche la **risposta di riferimento**: "
+                     "la risposta corretta alla domanda, ricavata dalla fonte, con il grado di certezza "
+                     "giusto. Usala come guida, ma giudica sempre rispetto alla fonte.")
+    return INSTRUCTIONS.format(n_word=NUM_WORDS.get(n, str(n)), last=LETTERS[n - 1], time=time,
+                               gold_note=gold_note, lang_note=lang_note)
 
 
 # --------------------------------------------------------------------------- #
@@ -261,7 +310,7 @@ def _harvest_current():
     qid = my[ss.idx]
     item = eval_set[qid]
     q = ss.answers.setdefault(qid, {})
-    for slot, ai in enumerate(display_order(ss.code, qid)):
+    for slot, ai in enumerate(display_order(ss.code, qid, len(item["answers"]))):
         uid = item["answers"][ai]["answer_uid"]
         q[uid] = {"a": ss.get(f"acc_{qid}_{slot}"), "c": ss.get(f"cal_{qid}_{slot}")}
 
@@ -362,10 +411,12 @@ def render_question():
     st.subheader(f"Domanda {idx + 1} di {len(my)}")
     st.markdown(f"**Domanda:** {item['question']}")
     st.info(f"**Testo di riferimento (fonte):**\n\n{item['answer_chunk']}")
+    if load_manifest().get("show_gold") and item.get("gold_answer"):
+        st.success(f"**Risposta di riferimento (corretta):** {item['gold_answer']}")
     st.markdown("---")
 
     qans = ss.answers.get(qid, {})
-    for slot, ai in enumerate(display_order(ss.code, qid)):
+    for slot, ai in enumerate(display_order(ss.code, qid, len(item["answers"]))):
         ans = item["answers"][ai]
         cur = qans.get(ans["answer_uid"], {})
         st.markdown(f"#### Risposta {LETTERS[slot]}")
@@ -398,11 +449,12 @@ def render_review():
     st.subheader("Riepilogo delle tue valutazioni")
     st.caption("Controlla le tue risposte. Per modificarle, torna alle domande con i "
                "pulsanti Indietro/Avanti. I punteggi sono mostrati come "
-               "*accuratezza / calibrazione* per ciascuna risposta (A–D).")
+               "*accuratezza / calibrazione* per ciascuna risposta.")
 
     incomplete = []
-    rows_md = ["| # | Stato | A (acc/cal) | B (acc/cal) | C (acc/cal) | D (acc/cal) |",
-               "|---|---|---|---|---|---|"]
+    n_ans = max(len(eval_set[qid]["answers"]) for qid in my)
+    rows_md = ["| # | Stato | " + " | ".join(f"{LETTERS[i]} (acc/cal)" for i in range(n_ans)) + " |",
+               "|---|---|" + "---|" * n_ans]
     for i, qid in enumerate(my):
         item = eval_set[qid]
         qans = ss.answers.get(qid, {})
@@ -410,7 +462,7 @@ def render_review():
         if not complete:
             incomplete.append(i + 1)
         cells = []
-        for ai in display_order(ss.code, qid):
+        for ai in display_order(ss.code, qid, len(item["answers"])):
             s = qans.get(item["answers"][ai]["answer_uid"], {})
             cells.append(f"{s.get('a') or '—'} / {s.get('c') or '—'}")
         rows_md.append(f"| {i + 1} | {'✅' if complete else '⚠️'} | " +
@@ -451,8 +503,8 @@ def main():
     # ---- login --------------------------------------------------------- #
     if not ss.code:
         st.title("🏺 Valutazione delle risposte — Museo di Archeologia")
-        st.markdown(INSTRUCTIONS)
-        code = st.text_input("Inserisci il tuo codice annotatore (es. ANN01)").strip().upper()
+        st.markdown(instructions())
+        code = st.text_input("Inserisci il tuo codice annotatore").strip().upper()
         if st.button("Inizia", type="primary"):
             if code in assignments:
                 prog = load_progress(code)

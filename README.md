@@ -1,5 +1,17 @@
 # Museum RAG — Human Annotation Platform
 
+> **Current study: v5 (ACL 2027, Dec 2026)** — data in `data_v5/`, built by `build_eval_set_v5.py`.
+> 90 questions from the 100-question subset scored by the large LLM judges; each question shows the
+> 5 answers (one per condition: none, Belém, Baradziej, Nnamdi, ours) of ONE of the 6 generator models,
+> blind and order-randomized. 15 questions per model. 5 annotators, 2 per question (every one of the
+> 10 annotator pairs shares 9 questions): 36 questions = 180 answers per annotator (~2 h 45 min,
+> resumable), 900 ratings in total. Annotator codes (`V5-XXXX`) are the keys of
+> `data_v5/assignments.json`; a rebuild keeps them. Run locally:
+> `ANNOTATION_DATA_DIR=data_v5 streamlit run app.py`. To deploy, follow the steps below with a **new**
+> Google Sheet and `ANNOTATION_DATA_DIR = "data_v5"` in the secrets. Keep the GitHub repo **private**:
+> `data_v5/` holds the codes and the hidden model/condition of every answer.
+> The sections below describe the first study (39 questions, 4 answers, 15 annotators).
+
 A free, remote-accessible annotation platform (Streamlit + Google Sheets) for the
 epistemic-prompt human evaluation.
 
